@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./scripts.js" type="module" defer></script>
+</head>
+<body>
+   <header>
+    <img src="./Imagenes/image 1.png" alt="AluraGeek">
+    <span class="logo__texto">AluraGeek</span>
+
+   </header>
+
+    <main>
+        <section class="productos__section">
+            <h2>Mis Productos</h2>
+            <ul class="productos__lista" id="lista-Productos" data-lista>
+
+            </ul>
+                <!-- Los productos se agregarán aquí dinámicamente -->
+        </section>
+
+        <section class="formulario__section">
+           <h2>Agregar nuevo producto</h2>
+            <form id="formularioProducto" data-formulario>
+                <input type="text" id="nombreProducto" placeholder="nombre......." data-nombre required>
+                <input type="number" id="producto__precioProducto" placeholder="precio....." data-precio required>
+                <input type="text" id="imagenProducto" placeholder="imagen....." data-imagen required>
+                <div class="botones__contenedor">
+                    <button class="btn-enviar" type="submit" >Enviar</button> 
+                    <button class="btn-limpiar" type="reset" id="limpiarFormulario">Limpiar</button> 
+                </div>
+            </form>
+
+         </section>
+    </main>
+
+    <footer> 
+        <div class="logo">
+            <img src="./Imagenes/image 1.png" alt="AluraGeek">
+            <span class="logo__texto">AluraGeek</span>
+        </div>
+        <div class="footer__creditos">
+            <p>DESARROLLADO POR  JUAN GABRIEL MENA</p>
+            <p>© 2026 ALURA LATAM- 2026.</p>
+        </div>    
+    </footer>
+</body>
+</html>
